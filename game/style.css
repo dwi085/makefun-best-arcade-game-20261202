@@ -1,0 +1,40 @@
+/* Emberfall — page chrome. The game itself is drawn on the canvas; this file
+   only centers it on a dark page and keeps the control hint readable. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070812;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 12px 24px;
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 0 2px #2a2350, 0 0 60px rgba(255, 140, 40, 0.18), 0 24px 60px rgba(0, 0, 0, 0.6);
+  background: #0b0e24;
+}
+
+#hint {
+  color: #8d86b8;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  user-select: none;
+}
